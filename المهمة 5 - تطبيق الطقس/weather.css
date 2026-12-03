@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b0e17;
+    color: white;
+    padding-top: 50px;
+}
+
+.container {
+    width: 600px;
+    max-width: 90%;
+    margin: auto;
+}
+
+h1 {
+    color: #f59e0b;
+    text-align: center;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #2d3548;
+    background-color: #161b29;
+    color: white;
+    font-size: 16px;
+}
+
+.search-box button {
+    background-color: #f59e0b;
+    color: black;
+    border: none;
+    padding: 0 22px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.recent-title {
+    color: #9ca3af;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.recent-list {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.recent-btn {
+    background-color: #161b29;
+    color: white;
+    border: 1px solid #2d3548;
+    padding: 5px 12px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.msg {
+    text-align: center;
+    color: #f87171;
+}
+
+.weather-box {
+    background-color: #161b29;
+    border: 1px solid #2d3548;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+}
+
+.temp {
+    font-size: 45px;
+    color: #f59e0b;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #2d3548;
+}

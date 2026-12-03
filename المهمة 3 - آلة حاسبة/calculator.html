@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>آلة حاسبة</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <p class="title">آلة حاسبة بلغة JavaScript</p>
+
+        <input type="text" id="display" value="0" readonly>
+
+        <div class="buttons" dir="ltr">
+            <button class="btn-red" onclick="clearScreen()">C</button>
+            <button class="btn-red" onclick="deleteOne()">حذف</button>
+            <button class="btn-yellow" onclick="press('%')">%</button>
+            <button class="btn-yellow" onclick="press('/')">/</button>
+
+            <button onclick="press('7')">7</button>
+            <button onclick="press('8')">8</button>
+            <button onclick="press('9')">9</button>
+            <button class="btn-yellow" onclick="press('*')">*</button>
+
+            <button onclick="press('4')">4</button>
+            <button onclick="press('5')">5</button>
+            <button onclick="press('6')">6</button>
+            <button class="btn-yellow" onclick="press('-')">-</button>
+
+            <button onclick="press('1')">1</button>
+            <button onclick="press('2')">2</button>
+            <button onclick="press('3')">3</button>
+            <button class="btn-yellow" onclick="press('+')">+</button>
+
+            <button class="btn-zero" onclick="press('0')">0</button>
+            <button onclick="press('.')">.</button>
+            <button class="btn-equal" onclick="calculate()">=</button>
+        </div>
+    </div>
+
+    <div class="hint">
+        <h4>اختصارات لوحة المفاتيح</h4>
+        <p>استخدم الأرقام 0-9 والعمليات + - * / و Enter للحساب و Escape للمسح و Backspace للحذف.</p>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+</html>
